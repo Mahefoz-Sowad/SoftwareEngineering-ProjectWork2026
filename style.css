@@ -145,7 +145,8 @@
         gap: 16px;
     }
 
-    .btn {
+
+    .link_button {
         padding: 14px 28px;
         border-radius: 25px;
         font-weight: 700;
@@ -156,23 +157,67 @@
         align-items: center;
         gap: 8px;
         border: none;
-        box-shadow: 0 4px 0 rgba(0, 0, 0, 0.15);
+        box-shadow: 0 4px 0 rgba(5, 5, 5, 0.15);
         transition: transform 0.1s;
     }
 
-    .btn:active {
-        transform: translateY(2px);
+    .link_button:hover {
+        box-shadow: 0 4px 0 rgba(7, 7, 7, 0.15);
+
     }
 
-    .btn-purple {
+    .link_button:active {
+        transform: translateY(3px);
+    }
+
+    .link_button_purple {
         background: var(--purple-primary);
         box-shadow: 0 4px 0 var(--purple-dark);
     }
 
-    .btn-green {
+    .link_button_green {
+
         background: var(--green-primary);
         box-shadow: 0 4px 0 var(--green-dark);
     }
+
+    .card_button {
+        align-self: center;
+        padding: 14px 28px;
+        border-radius: 5px;
+        min-width: 100%;
+        font-weight: 700;
+        font-size: 15px;
+        color: white;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: none;
+        box-shadow: 0 4px 0 rgba(5, 5, 5, 0.15);
+        transition: transform 0.1s;
+    }
+
+    .card_button:hover {
+        box-shadow: 0 4px 0 rgba(7, 7, 7, 0.15);
+
+    }
+
+    .card_button:active {
+        transform: translateY(3px);
+    }
+
+    .card_button_purple {
+        background: var(--purple-primary);
+        box-shadow: 0 4px 0 var(--purple-dark);
+    }
+
+    .card_button_green {
+
+        background: var(--green-primary);
+        box-shadow: 0 4px 0 var(--green-dark);
+    }
+
 
     /* MAIN CONTAINER */
     .container {
@@ -329,6 +374,15 @@
         flex: 1;
     }
 
+    .f_link {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .f_link a {
+        flex-direction: column;
+    }
+
     .card-title {
         font-size: 16px;
         font-weight: 700;
@@ -347,17 +401,6 @@
         display: flex;
         align-items: center;
         gap: 8px;
-    }
-
-    .card-btn {
-        width: 100%;
-        padding: 10px;
-        border: none;
-        border-radius: 10px;
-        font-weight: 700;
-        color: white;
-        cursor: pointer;
-        text-align: center;
     }
 
     /* CATEGORY CARDS */
@@ -416,6 +459,7 @@
         font-weight: 800;
         box-shadow: 0 3px 0 #d99b00;
     }
+
 
     /* HOW IT WORKS */
     .how-it-works {
@@ -485,7 +529,7 @@
         background-position: center -14vw;
         background-size: 100% auto;
         color: white;
-        padding-top: clamp(90px, 14vw, 1500px); 
+        padding-top: clamp(90px, 14vw, 1500px);
     }
 
     .footer-content {
