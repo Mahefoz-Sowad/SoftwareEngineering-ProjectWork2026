@@ -7,5 +7,4 @@ Add all the images in the Image folder.
 
 WebSite's Link: https://playpals.click
 
-* if domain is not working use this link below
-* * Link: 
+* if needed and this domain is not working (due to domain expiration), you can send an email to notify. E-mail: mahefoz.sowad@centria.fi
