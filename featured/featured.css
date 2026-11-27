@@ -46,7 +46,6 @@
     gap: 8px;
     
     background-color: #ffffff;
-    color: #9de153;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     font-weight: 700;
     font-size: 0.95rem;
@@ -54,6 +53,12 @@
     padding: 8px 18px;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(24, 24, 27, 0.15);
+}
+.green{
+    color: #9de153;
+}
+.not_green{
+    color: #7c3aed;
 }
 
 .featured_description p {
