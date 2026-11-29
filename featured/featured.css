@@ -1,16 +1,18 @@
 .featured_title h2 {
     font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
-    font-size: 2.5rem;
-    font-weight: 100;
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    font-weight: 600;
     color: #18181b;
     padding-bottom: 1%;
-
+    line-height: 1.2;
 }
 
 .featured_title p {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(0.95rem, 1.5vw, 1.05rem);
     font-weight: 700;
     padding-bottom: 2%;
+    line-height: 1.5;
 }
 
 .featured_body {
@@ -18,17 +20,21 @@
     flex-direction: row;
     align-items: stretch;
     justify-content: flex-start;
-    gap: 50px;
+    gap: clamp(24px, 4vw, 50px);
+    width: 100%;
 }
 
 .featured_welcome {
     flex: 0 1 50%;
+    min-width: 0;
 }
 
 .featured_thumbnail {
     position: relative;
     width: 100%;
+    min-width: 0;
 }
+
 .featured_thumbnail img {
     display: block;
     width: 100%;
@@ -36,70 +42,90 @@
     border-radius: 16px;
     box-shadow: -4px 4px 20px #18181b55;
 }
+
 .thumbnail_badge {
     position: absolute;
     top: 16px;
     right: 16px;
-    
+    max-width: calc(100% - 32px);
+
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    
+
     background-color: #ffffff;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     font-weight: 700;
-    font-size: 0.95rem;
-    
+    font-size: clamp(0.8rem, 1.3vw, 0.95rem);
+
     padding: 8px 18px;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(24, 24, 27, 0.15);
 }
-.green{
+
+.green {
     color: #9de153;
 }
-.not_green{
+
+.not_green {
     color: #7c3aed;
+}
+
+.featured_description {
+    min-width: 0;
 }
 
 .featured_description p {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(0.95rem, 1.4vw, 1rem);
     font-weight: 500;
-    margin-top: 5%;
-    margin-bottom: 2%;
+    line-height: 1.6;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
 }
 
 .featured_info {
     flex: 1;
     min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .featured_join_guide {
     box-sizing: border-box;
     width: 100%;
-    height: 30%;
     padding: 20px 24px;
     border-radius: 16px;
     background-color: #9de153;
     color: #000000;
-    margin-bottom: 2%;
     box-shadow: -4px 4px 20px #18181b55;
-
+    min-width: 0;
 }
 
 .featured_join_guide_text {
-    padding: 2.5%;
+    padding: 4px;
+    min-width: 0;
 }
 
 .featured_join_guide_text h3 {
     font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
-    font-weight: 100;
-    padding-bottom: 2%;
-
+    font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+    font-weight: 600;
+    padding-bottom: 8px;
+    line-height: 1.25;
 }
 
 .featured_join_guide_text p {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(0.9rem, 1.35vw, 1rem);
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
 
+.featured_join_guide_text a {
+    overflow-wrap: anywhere;
 }
 
 .featured_join_guide_text a:hover {
@@ -109,57 +135,73 @@
 .featured_data {
     box-sizing: border-box;
     width: 100%;
-    height: 68%;
+    flex: 1;
     padding: 20px 24px;
     border: 2px solid #9de153;
     border-radius: 16px;
     background-color: #f3fbec;
     color: #000000;
     box-shadow: -4px 4px 20px #18181b55;
-
+    min-width: 0;
 }
 
 .featured_data_text {
-    padding: 2.5%;
-
+    padding: 4px;
+    min-width: 0;
 }
 
 .featured_data_text h3 {
     font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
-    font-size: 25px;
-    font-weight: 100;
-    padding-bottom: 2%;
+    font-size: clamp(1.25rem, 2vw, 1.5625rem);
+    font-weight: 600;
+    padding-bottom: 8px;
+    line-height: 1.25;
 }
 
 .featured_data_list {
     list-style: none;
-    padding: 2%;
+    padding: 4px 0;
     margin: 0;
 }
 
 .featured_data_list li {
     display: flex;
     flex-direction: row;
-    padding: 2%;
+    padding: 8px 4px;
+    min-width: 0;
 }
 
 .veriable_value {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(110px, 1fr) minmax(0, 1.4fr);
     align-items: start;
-    gap: 16px;
+    gap: 12px 16px;
     width: 100%;
+    min-width: 0;
 }
 
-.veriable_side p,
+.veriable_side,
+.value_side {
+    min-width: 0;
+}
+
+.veriable_side p {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
 .value_side p {
     margin: 0;
+    overflow-wrap: anywhere;
+    padding-left: 10%;
 }
 
 .veriable {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(0.9rem, 1.3vw, 1rem);
     font-weight: 600;
-    padding-left: 2%;
+    padding-left: 4px;
 
     display: flex;
     align-items: flex-start;
@@ -168,48 +210,68 @@
 
 .value {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(0.9rem, 1.3vw, 1rem);
     font-weight: 400;
-}
-
-.featured_ending h2 {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    font-size: 1.2rem;
-    font-weight: 100;
-
+    line-height: 1.5;
 }
 
 .featured_ending {
     display: flex;
     flex-direction: column;
-    justify-self: center;
-    align-content: center;
-    margin-top: 10%;
+    align-items: center;
+    justify-content: center;
+    margin-top: clamp(36px, 8vw, 80px);
+    gap: 14px;
+    width: 100%;
+}
+
+.featured_disclaimer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 100%;
+    padding: 0 12px;
 }
 
 #featured_ending_icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    align-self: center;
-    text-align: center;
-    max-width: 20%;
-    padding: 8px 15px;
-    font-size: 1rem;
+    font-size: 0.9rem;
     font-weight: 800;
     color: #ffffff;
     background-color: #6ed302;
-    border-radius: 100px;
-    cursor: default;
+    border-radius: 50%;
+    text-decoration: none;
+    cursor: pointer;
 }
 
-
+.featured_ending h2 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+    font-weight: 600;
+    line-height: 1.45;
+    color: #18181b;
+    margin: 0;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
 
 #back_btn {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     align-self: center;
     text-align: center;
-    margin-top: 3%;
-    max-width: 20%;
-    padding: 10px 50px;
-    font-size: 1rem;
+    margin-top: 8px;
+    width: fit-content;
+    min-width: 160px;
+    max-width: 100%;
+    padding: 12px 32px;
+    font-size: clamp(0.95rem, 1.3vw, 1rem);
     font-weight: 600;
     color: #ffffff;
     background-color: #6ed302;
@@ -220,11 +282,61 @@
 }
 
 #back_btn:hover {
-    background-color: #6ed302;
+    background-color: #5fb800;
+}
+
+#back_btn:active {
+    transform: translateY(2px);
+}
+
+@media (max-width: 1024px) {
+    .featured_body {
+        gap: 28px;
+    }
+
+    .featured_welcome {
+        flex: 0 1 48%;
+    }
 }
 
 @media (max-width: 768px) {
     .featured_body {
         flex-direction: column;
+        gap: 24px;
+    }
+
+    .featured_welcome {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+
+    .featured_info {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .thumbnail_badge {
+        top: 10px;
+        right: 10px;
+        padding: 6px 12px;
+        gap: 6px;
+        border-radius: 8px;
+    }
+
+    .featured_join_guide,
+    .featured_data {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .veriable_value {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    #back_btn {
+        width: 100%;
+        padding: 12px 20px;
     }
 }
