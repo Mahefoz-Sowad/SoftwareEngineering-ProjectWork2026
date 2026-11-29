@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlayPals - Guides</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        .container_guides {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 36px 20px 64px;
+        }
+
+        .guides_title {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .guides_title h2 {
+            font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(2.1rem, 5vw, 3.2rem);
+            font-weight: 600;
+            color: #18181b;
+            text-decoration: underline;
+            text-underline-offset: 8px;
+            margin: 16px 0 10px;
+        }
+
+        .guides_title p {
+            font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+            font-weight: 500;
+            color: #2c3038;
+            margin: 0;
+        }
+
+        .guides_list {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .guide_card {
+            background: #f0f0f0ce;
+            border-radius: 16px;
+            padding: clamp(20px, 4vw, 28px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            min-width: 0;
+        }
+
+        .guide_card h3 {
+            font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(1.2rem, 2vw, 1.5rem);
+            font-weight: 600;
+            color: #18181b;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .guide_card p {
+            font-size: clamp(0.95rem, 1.4vw, 1.05rem);
+            font-weight: 500;
+            color: #18181b;
+            line-height: 1.65;
+            margin-bottom: 10px;
+            overflow-wrap: anywhere;
+        }
+
+        .guide_card ol {
+            padding-left: 22px;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .guide_card li {
+            font-size: clamp(0.95rem, 1.4vw, 1.05rem);
+            font-weight: 500;
+            color: #18181b;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 480px) {
+            .container_guides {
+                padding: 24px 12px 48px;
+            }
+
+            .guide_card {
+                border-radius: 14px;
+                padding: 18px 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero">
+        <header>
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="Images/mainlogo.png" alt="PlayPals Home">
+                    </a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="communities.html">Communities</a></li>
+                        <li><a href="create.html">Create</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="hero-content">
+            <img src="Images/herobanner_title_combined.png" alt="Find Minecraft events and communities"
+                class="hero-title-img">
+        </div>
+        <svg class="hero_wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,45 C240,10 480,75 720,45 C960,15 1200,70 1440,40 L1440,80 L0,80 Z" fill="#f8fafc"></path>
+        </svg>
+    </section>
+
+    <main class="container_guides">
+        <div class="guides_title">
+            <h2>Guides</h2>
+            <p>Quick walkthroughs for browsing listings, joining servers, and sharing your own events.</p>
+        </div>
+
+        <div class="guides_list">
+            <article class="guide_card">
+                <h3>1. Finding &amp; Joining an Event or Community</h3>
+                <ol>
+                    <li>Open <strong>Events</strong> or <strong>Communities</strong> from the top navigation bar or hero buttons.</li>
+                    <li>Check the listing's edition (Java or Bedrock), game version/modpack, language, and player cap.</li>
+                    <li>Follow the instructions in the <strong>How to Join</strong> box (such as joining the linked Discord or checking the server IP).</li>
+                </ol>
+            </article>
+
+            <article class="guide_card">
+                <h3>2. Creating a Listing</h3>
+                <ol>
+                    <li>Go to the <strong>Create</strong> page from the navigation menu.</li>
+                    <li>Choose whether you are posting an event or a community and fill in the title, category, version, and access details.</li>
+                    <li>Include clear joining instructions so players know where to find your server address, rules, or schedule.</li>
+                </ol>
+            </article>
+
+            <article class="guide_card">
+                <h3>3. Tips for Great Listings</h3>
+                <p>Keep your title clear and accurate, specify time zones for scheduled events, and double-check that invite links or server details are up to date before sharing.</p>
+                <p>PlayPals displays listing details shared by creators and does not directly host external servers.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="Images/logo_footer.png" alt="logo_footer">
+                </div>
+                <h3>Gaming events and<br>communities in one place.</h3>
+            </div>
+
+            <div class="footer-column">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="communities.html">Communities</a></li>
+                    <li><a href="create.html">Create Listing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="guides.html">Guides</a></li>
+                    <li><a href="community_rules.html">Community Rules</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://discord.com/" class="footer_link_icons" target="_blank"><img
+                            src="Images/discordicon.png" alt="discord icon"></a>
+                    <a href="https://www.youtube.com/" class="footer_link_icons" target="_blank"><img
+                            src="Images/yt.png" alt="yt icon"></a>
+                    <a href="https://www.instagram.com/" class="footer_link_icons" target="_blank"><img
+                            src="Images/igicon.png" alt="IG icon"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="subfooter">
+            <div class="subfooter-content">
+                <span>&copy; 2026 PlayPals. All rights reserved.</span>
+                <span>Made for gamers, by gamers.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

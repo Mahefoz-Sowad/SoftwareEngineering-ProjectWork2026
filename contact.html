@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlayPals - Contact</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="create_style.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        .container_contact {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: clamp(24px, 4vw, 48px) clamp(16px, 4vw, 24px) clamp(48px, 8vw, 80px);
+        }
+
+        .contact_header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-bottom: clamp(24px, 4vw, 36px);
+            gap: 10px;
+        }
+
+        .contact_header h2 {
+            font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(2.1rem, 5vw, 3.5rem);
+            font-weight: 600;
+            color: #18181b;
+            margin: clamp(12px, 3vw, 24px) 0 0;
+            text-decoration: underline;
+            text-underline-offset: 8px;
+            line-height: 1.15;
+        }
+
+        .contact_header p {
+            font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+            font-weight: 500;
+            color: var(--text-muted);
+            max-width: 600px;
+            line-height: 1.55;
+            margin: 0;
+        }
+
+        .contact_card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: clamp(22px, 4vw, 36px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+            min-width: 0;
+        }
+
+        .contact_form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form_row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .form_group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            min-width: 0;
+        }
+
+        .form_group label {
+            font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(1rem, 1.4vw, 1.15rem);
+            font-weight: 600;
+            color: #18181b;
+        }
+
+        .form_group input,
+        .form_group select,
+        .form_group textarea {
+            width: 100%;
+            min-width: 0;
+            padding: 13px 16px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(0.95rem, 1.3vw, 1rem);
+            font-weight: 500;
+            color: #18181b;
+            background-color: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+
+        .form_group input:focus,
+        .form_group select:focus,
+        .form_group textarea:focus {
+            outline: none;
+            background-color: #ffffff;
+            border-color: var(--purple-primary);
+            box-shadow: 0 0 0 3px rgba(140, 43, 238, 0.14);
+        }
+
+        .form_group textarea {
+            min-height: 150px;
+            resize: vertical;
+            line-height: 1.6;
+        }
+
+        .contact_actions {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            margin-top: 6px;
+        }
+
+        .contact_submit_btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            width: fit-content;
+            min-width: 190px;
+            max-width: 100%;
+            padding: 14px 32px;
+            font-size: clamp(0.95rem, 1.4vw, 1.05rem);
+            font-weight: 700;
+            color: #ffffff;
+            background-color: #6740b1;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .contact_submit_btn:hover {
+            background-color: #52338d;
+        }
+
+        .contact_submit_btn:active {
+            transform: translateY(2px);
+        }
+
+        .contact_status {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--green-dark);
+            text-align: center;
+            min-height: 22px;
+        }
+
+        @media (max-width: 680px) {
+            .form_row {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact_card {
+                border-radius: 16px;
+                padding: 18px 16px;
+            }
+
+            .contact_submit_btn {
+                width: 100%;
+                padding: 13px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero">
+        <header>
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="Images/mainlogo.png" alt="PlayPals Home">
+                    </a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="communities.html">Communities</a></li>
+                        <li><a href="create.html">Create</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="hero-content">
+            <img src="Images/herobanner_title_combined.png" alt="Find Minecraft events and communities"
+                class="hero-title-img">
+        </div>
+        <svg class="hero_wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,45 C240,10 480,75 720,45 C960,15 1200,70 1440,40 L1440,80 L0,80 Z" fill="#f8fafc"></path>
+        </svg>
+    </section>
+
+    <main class="container_contact">
+        <div class="contact_header">
+            <h2>Contact</h2>
+            <p>Have a question or need support? Send us a message below.</p>
+        </div>
+
+        <div class="contact_card">
+            <form class="contact_form" id="contactForm">
+                <div class="form_row">
+                    <div class="form_group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required />
+                    </div>
+
+                    <div class="form_group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                    </div>
+                </div>
+
+                <div class="form_group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Select a subject</option>
+                        <option value="inquiry">Inquiry</option>
+                        <option value="bug_report">Bug Report</option>
+                        <option value="support">Support</option>
+                        <option value="abuse_report">Abuse Report</option>
+
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <div class="contact_actions">
+                    <button type="submit" class="contact_submit_btn">Send Message</button>
+                    <p class="contact_status" id="contactStatus" aria-live="polite"></p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="Images/logo_footer.png" alt="logo_footer">
+                </div>
+                <h3>Gaming events and<br>communities in one place.</h3>
+            </div>
+
+            <div class="footer-column">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="communities.html">Communities</a></li>
+                    <li><a href="create.html">Create Listing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="guide.html">Guides</a></li>
+                    <li><a href="community_rules.html">Community Rules</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://discord.com/" class="footer_link_icons" target="_blank"><img
+                            src="Images/discordicon.png" alt="discord icon"></a>
+                    <a href="https://www.youtube.com/" class="footer_link_icons" target="_blank"><img
+                            src="Images/yt.png" alt="yt icon"></a>
+                    <a href="https://www.instagram.com/" class="footer_link_icons" target="_blank"><img
+                            src="Images/igicon.png" alt="IG icon"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="subfooter">
+            <div class="subfooter-content">
+                <span>&copy; 2026 PlayPals. All rights reserved.</span>
+                <span>Made for gamers, by gamers.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const contactForm = document.getElementById('contactForm');
+        const contactStatus = document.getElementById('contactStatus');
+
+        contactForm.addEventListener('submit', function (event) {
+            event.preventDefault();
+            contactStatus.textContent = 'Thank you! Your message has been prepared.';
+            contactForm.reset();
+        });
+    </script>
+</body>
+
+</html>
