@@ -299,6 +299,7 @@ nav a:hover {
     position: relative;
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -322,6 +323,24 @@ nav a:hover {
 .card-banner.minigames {
     background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
         url('Images/parkour.png') no-repeat center center / cover;
+}
+
+.card-banner[data-has-thumb="true"] {
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        var(--card-banner-img) no-repeat center center / cover;
+}
+
+.card-banner[style*="--card-banner-img"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.42));
+    pointer-events: none;
+}
+
+.card-banner > * {
+    position: relative;
+    z-index: 1;
 }
 
 .card-tag {

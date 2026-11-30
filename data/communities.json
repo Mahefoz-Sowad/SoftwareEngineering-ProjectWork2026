@@ -1,0 +1,361 @@
+[
+  {
+    "id": "buildtime-server",
+    "name": "BuildTime Server",
+    "tagline": "A creative community",
+    "thumbnail": "/Images/creative_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Open",
+    "participants": "Max 35",
+    "joinText": "Join the BuildTime Server's Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/buildtimeserver",
+    "joinAfterLink": " . The server IP can be found from the discord group chat.",
+    "description": [
+      "BuildTime Server is a creative multiplayer community focused on casual building, architectural projects, and collaborative design.",
+      "Players can join an open, welcoming server environment, bring large-scale ideas to life, and share inspiration with fellow builders.",
+      "Welcome!"
+    ]
+  },
+  {
+    "id": "happy-valley-smp",
+    "name": "Happy Valley SMP",
+    "tagline": "A survival community",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Whitelist",
+    "participants": "Max 35",
+    "joinText": "Join the Happy Valley SMP Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/happyvalley",
+    "joinAfterLink": " and request whitelist access. The server IP will be provided after approval.",
+    "description": [
+      "Happy Valley SMP is a friendly survival multiplayer community focused on casual play, building, and exploring together.",
+      "Players can join a welcoming server environment, work on shared projects, and enjoy a relaxed vanilla experience.",
+      "Welcome!"
+    ]
+  },
+  {
+    "id": "builders-guild-server",
+    "name": "Builder's Guild Server",
+    "tagline": "Collaborative build challenges and plots",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Open",
+    "participants": "Max 40",
+    "joinText": "Join Builder's Guild Server on Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/buildersguild",
+    "joinAfterLink": ". Server details are pinned in the welcome channel.",
+    "description": [
+      "Builder's Guild Server brings together creative players who enjoy themed build prompts, group megabuilds, and feedback.",
+      "Jump straight into open creative plots and team up with fellow builders."
+    ]
+  },
+  {
+    "id": "miners-world-smp",
+    "name": "Miner's World SMP",
+    "tagline": "Classic survival with a tight-knit crew",
+    "thumbnail": "/Images/creative_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Whitelist",
+    "participants": "Max 45",
+    "joinText": "Request whitelist access in Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/minersworldsmp",
+    "joinAfterLink": ". Applications are checked regularly.",
+    "description": [
+      "Miner's World SMP is a classic vanilla survival world centered on exploration, community infrastructure, and cooperative play.",
+      "Built for players who enjoy steady progression and respectful multiplayer camaraderie."
+    ]
+  },
+  {
+    "id": "creative-castles",
+    "name": "Creative Castles",
+    "tagline": "Fortresses, towers, and fantasy architecture",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Open",
+    "participants": "Max 30",
+    "joinText": "Hop into the Creative Castles Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/creativecastles",
+    "joinAfterLink": ". The server address is shared in the info channel.",
+    "description": [
+      "Creative Castles is dedicated to medieval fortresses, fantasy citadels, bridges, and scenic terrain builds.",
+      "Open to builders of all skill levels looking for a relaxed creative space."
+    ]
+  },
+  {
+    "id": "nice-smp",
+    "name": "Nice SMP",
+    "tagline": "Chill vanilla survival with friendly neighbors",
+    "thumbnail": "/Images/creative_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Whitelist",
+    "participants": "Max 50",
+    "joinText": "Join the Nice SMP Discord to apply:",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/nicesmp",
+    "joinAfterLink": " A short intro helps keep the community welcoming.",
+    "description": [
+      "Nice SMP focuses on low-stress survival, shared resource hubs, and fun community mini-events.",
+      "Play solo or team up with neighbors on base builds and expeditions."
+    ]
+  },
+  {
+    "id": "creativebuild-server",
+    "name": "CreativeBuild Server",
+    "tagline": "Sandbox building without limits",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Open",
+    "participants": "Max 40",
+    "joinText": "Connect with the CreativeBuild community on Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/creativebuild",
+    "joinAfterLink": ". Find the IP in the server-info channel.",
+    "description": [
+      "CreativeBuild Server offers an open creative environment for experimenting with styles, interiors, and redstone contraptions.",
+      "Drop in anytime to build and share screenshots with the group."
+    ]
+  },
+  {
+    "id": "goodtime-smp",
+    "name": "GoodTime SMP",
+    "tagline": "Long-term survival and community projects",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Whitelist",
+    "participants": "Max 50",
+    "joinText": "Apply on the GoodTime SMP Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/goodtimesmp",
+    "joinAfterLink": " Whitelisting is open for active players.",
+    "description": [
+      "GoodTime SMP is a community-driven survival world with player shops, spawn districts, and weekend events.",
+      "Ideal for players looking for an active, cooperative survival server."
+    ]
+  },
+  {
+    "id": "funbuilds-server",
+    "name": "FunBuilds Server",
+    "tagline": "Playful builds, pixel art, and creative hangouts",
+    "thumbnail": "/Images/creative_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Open",
+    "participants": "Max 35",
+    "joinText": "Join FunBuilds Server on Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/funbuilds",
+    "joinAfterLink": ". Server IP is listed in the Discord announcements.",
+    "description": [
+      "FunBuilds Server is all about lighthearted creative projects, colorful builds, and hanging out with other players.",
+      "Open access makes it easy to jump in and start building right away."
+    ]
+  },
+  {
+    "id": "campingcraft-smp",
+    "name": "CampingCraft SMP",
+    "tagline": "Wilderness survival, cabins, and trail towns",
+    "thumbnail": "/Images/creative_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Whitelist",
+    "participants": "Max 40",
+    "joinText": "Join the CampingCraft SMP Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/campingcraft",
+    "joinAfterLink": " Submit a quick whitelist note to get started.",
+    "description": [
+      "CampingCraft SMP blends cozy wilderness survival with woodland camps, trails, and shared community outposts.",
+      "Great for explorers and builders who love nature-inspired survival."
+    ]
+  },
+  {
+    "id": "buildsite-server",
+    "name": "BuildSite Server",
+    "tagline": "Architectural layouts, towns, and group builds",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Open",
+    "participants": "Max 35",
+    "joinText": "Visit the BuildSite Server Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/buildsitediscord",
+    "joinAfterLink": ". You can find the server IP in the Discord chat.",
+    "description": [
+      "BuildSite Server is a creative hub for planning towns, testing designs, and collaborating on shared builds.",
+      "Open to anyone who enjoys building in a welcoming multiplayer setting."
+    ]
+  },
+  {
+    "id": "cutecraft-smp",
+    "name": "CuteCraft SMP",
+    "tagline": "Pastel builds, cozy villages, and friendly survival",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Whitelist",
+    "participants": "Max 45",
+    "joinText": "Join CuteCraft SMP via Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/cutecraftsmp",
+    "joinAfterLink": " Whitelist spots are approved daily.",
+    "description": [
+      "CuteCraft SMP is a warm, community-focused survival server with cozy villages, collaborative builds, and friendly players.",
+      "Designed for a relaxed pace where everyone can build and explore together."
+    ]
+  },
+  {
+    "id": "skyblock-haven",
+    "name": "SkyBlock Haven",
+    "tagline": "Island progression, co-op challenges, and trading",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Open",
+    "participants": "Max 60",
+    "joinText": "Join SkyBlock Haven on Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/skyblockhaven",
+    "joinAfterLink": ". Server address is in the #join channel.",
+    "description": [
+      "SkyBlock Haven focuses on creative sky island expansions, co-op teams, and friendly community leaderboards.",
+      "Start solo or team up with friends to turn a small island into a thriving hub."
+    ]
+  },
+  {
+    "id": "redstone-lab-network",
+    "name": "Redstone Lab Network",
+    "tagline": "Contraptions, farms, and technical engineering",
+    "thumbnail": "/Images/creative_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Whitelist",
+    "participants": "Max 30",
+    "joinText": "Apply in the Redstone Lab Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/redstonelab",
+    "joinAfterLink": " Share a build idea or contraption you enjoy.",
+    "description": [
+      "Redstone Lab Network is a technical creative space for testing mechanics, flying machines, sorting systems, and farm designs.",
+      "A great spot to swap ideas and troubleshoot builds with fellow tinkerers."
+    ]
+  },
+  {
+    "id": "harborview-smp",
+    "name": "Harborview SMP",
+    "tagline": "Coastal towns, ports, and collaborative survival",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Whitelist",
+    "participants": "Max 50",
+    "joinText": "Join the Harborview SMP Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/harborviewsmp",
+    "joinAfterLink": " Whitelist applications are reviewed daily.",
+    "description": [
+      "Harborview SMP centers around seaside settlements, docks, lighthouses, and shared survival projects.",
+      "Ideal for builders and survival players who enjoy coastal themes and community events."
+    ]
+  },
+  {
+    "id": "pixel-plaza-creative",
+    "name": "Pixel Plaza Creative",
+    "tagline": "Community showcases, spawn builds, and freebuild",
+    "thumbnail": "/Images/creative_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Creative",
+    "access": "Open",
+    "participants": "Max 45",
+    "joinText": "Hop into Pixel Plaza Creative on Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/pixelplaza",
+    "joinAfterLink": ". Find the server IP in the Discord info tab.",
+    "description": [
+      "Pixel Plaza Creative is a lively building server featuring community showcases, build swaps, and open plots.",
+      "Jump in anytime to create, explore other players' builds, and connect with the community."
+    ]
+  },
+  {
+    "id": "meadowlark-smp",
+    "name": "Meadowlark SMP",
+    "tagline": "Peaceful survival, farming, and community towns",
+    "thumbnail": "/Images/smp_croped.png",
+    "badgeText": "Community",
+    "language": "English",
+    "edition": "Java",
+    "versionInfo": "1.21.4/Vanilla",
+    "category": "Survival",
+    "access": "Open",
+    "participants": "Max 40",
+    "joinText": "Join the Meadowlark SMP Discord at",
+    "joinUrl": "https://discord.com/",
+    "joinLinkLabel": "https://discord.gg/meadowlarksmp",
+    "joinAfterLink": ". Server details are shared in the welcome channel.",
+    "description": [
+      "Meadowlark SMP is an approachable survival world built around community farms, cozy cottages, and helpful players.",
+      "Great for anyone looking for a welcoming survival server to call home."
+    ]
+  }
+]
