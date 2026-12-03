@@ -9,173 +9,8 @@
         href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
         rel="stylesheet">
     <link href="style.css" rel="stylesheet">
-    <link href="create_style.css" rel="stylesheet">
+    <link href="contact.css" rel="stylesheet">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <style>
-        .container_contact {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: clamp(24px, 4vw, 48px) clamp(16px, 4vw, 24px) clamp(48px, 8vw, 80px);
-        }
-
-        .contact_header {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            margin-bottom: clamp(24px, 4vw, 36px);
-            gap: 10px;
-        }
-
-        .contact_header h2 {
-            font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
-            font-size: clamp(2.1rem, 5vw, 3.5rem);
-            font-weight: 600;
-            color: #18181b;
-            margin: clamp(12px, 3vw, 24px) 0 0;
-            text-decoration: underline;
-            text-underline-offset: 8px;
-            line-height: 1.15;
-        }
-
-        .contact_header p {
-            font-size: clamp(0.95rem, 1.5vw, 1.1rem);
-            font-weight: 500;
-            color: var(--text-muted);
-            max-width: 600px;
-            line-height: 1.55;
-            margin: 0;
-        }
-
-        .contact_card {
-            background: #ffffff;
-            border-radius: 20px;
-            padding: clamp(22px, 4vw, 36px);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
-            min-width: 0;
-        }
-
-        .contact_form {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        .form_row {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 20px;
-        }
-
-        .form_group {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            min-width: 0;
-        }
-
-        .form_group label {
-            font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
-            font-size: clamp(1rem, 1.4vw, 1.15rem);
-            font-weight: 600;
-            color: #18181b;
-        }
-
-        .form_group input,
-        .form_group select,
-        .form_group textarea {
-            width: 100%;
-            min-width: 0;
-            padding: 13px 16px;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: clamp(0.95rem, 1.3vw, 1rem);
-            font-weight: 500;
-            color: #18181b;
-            background-color: #f8fafc;
-            border: 2px solid #e2e8f0;
-            border-radius: 12px;
-            transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-        }
-
-        .form_group input:focus,
-        .form_group select:focus,
-        .form_group textarea:focus {
-            outline: none;
-            background-color: #ffffff;
-            border-color: var(--purple-primary);
-            box-shadow: 0 0 0 3px rgba(140, 43, 238, 0.14);
-        }
-
-        .form_group textarea {
-            min-height: 150px;
-            resize: vertical;
-            line-height: 1.6;
-        }
-
-        .contact_actions {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 12px;
-            margin-top: 6px;
-        }
-
-        .contact_submit_btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            width: fit-content;
-            min-width: 190px;
-            max-width: 100%;
-            padding: 14px 32px;
-            font-size: clamp(0.95rem, 1.4vw, 1.05rem);
-            font-weight: 700;
-            color: #ffffff;
-            background-color: #6740b1;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background-color 0.2s ease, transform 0.15s ease;
-        }
-
-        .contact_submit_btn:hover {
-            background-color: #52338d;
-        }
-
-        .contact_submit_btn:active {
-            transform: translateY(2px);
-        }
-
-        .contact_status {
-            font-size: 0.95rem;
-            font-weight: 600;
-            color: var(--green-dark);
-            text-align: center;
-            min-height: 22px;
-        }
-
-        @media (max-width: 680px) {
-            .form_row {
-                grid-template-columns: 1fr;
-                gap: 16px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .contact_card {
-                border-radius: 16px;
-                padding: 18px 16px;
-            }
-
-            .contact_submit_btn {
-                width: 100%;
-                padding: 13px 20px;
-            }
-        }
-    </style>
 </head>
 
 <body>
@@ -311,17 +146,12 @@
             </div>
         </div>
     </footer>
+    <!-- Firebase App (Core) & Firestore Compat SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 
-    <script>
-        const contactForm = document.getElementById('contactForm');
-        const contactStatus = document.getElementById('contactStatus');
-
-        contactForm.addEventListener('submit', function (event) {
-            event.preventDefault();
-            contactStatus.textContent = 'Thank you! Your message has been prepared.';
-            contactForm.reset();
-        });
-    </script>
+    <!-- script -->
+    <script src="contact.js"></script>
 </body>
 
 </html>
