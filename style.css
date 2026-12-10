@@ -916,16 +916,22 @@ footer {
 
     .nav_panel>a {
         padding: 10px;
+        margin-right: 3px;
+        margin-left: 3px;
+        margin: 2px;
+        border: 10px white;
+        border-width: 10px;
+        border-radius: 20% 40%;
+
         -webkit-tap-highlight-color: transparent;
+        background: var(--purple-dark);
 
     }
-    .nav_panel>a:focus {
-        background-color: var(--purple-dark);
-        border-radius: 10%;   
-    }
+
     .nav_panel>a:active{
-        background-color: var(--purple-dark);
-        border-radius: 10%;
+        background-color: var(--purple-footer);
+        border-radius: 20% 40%;
+        transform: translateY(2px);
     }
 
 
