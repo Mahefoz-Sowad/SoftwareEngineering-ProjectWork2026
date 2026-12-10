@@ -914,7 +914,7 @@ footer {
         background-color: rgba(140, 43, 238, 0.955);
     }
 
-
+    /*
     .nav_panel>a {
         padding: 10px;
         margin-right: 3px;
@@ -925,6 +925,8 @@ footer {
         border: 1px solid rgba(255, 255, 255, 0.14);
         -webkit-tap-highlight-color: transparent;
         background: rgba(99, 27, 175, 0.4);
+        transition: all 0.6s ease-out;
+
 
     }
 
@@ -933,6 +935,24 @@ footer {
         padding: 9px 20px;
         border-radius: 30px;
         transform: translateY(2px);
+    }
+    */
+    
+    .nav_panel>a {
+        display: inline-block;
+        margin: 2px;
+        padding: 9px 20px;
+        border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: rgba(99, 27, 175, 0.4);
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+        user-select: none;
+        transition: background-color 120ms ease-out, transform 120ms ease-out;
+    }
+    .nav_panel>a:active {
+        background: rgb(98, 20, 181);
+        transform: scale(0.97) translateY(1px);
     }
 
 
