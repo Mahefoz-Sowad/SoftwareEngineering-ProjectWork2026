@@ -74,9 +74,9 @@ nav a {
     font-size: 15px;
     color: #1f1b38;
     padding: 9px 20px;
-    border-radius: 8px;
+    border-radius: 30px;
     line-height: 1.2;
-    transition: all 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .logo img {
@@ -851,6 +851,7 @@ footer {
 
 /* Small mobile screens */
 @media (max-width: 480px) {
+
     /* Header & Nav */
     header {
         padding: 10px 10px 0;
@@ -919,18 +920,17 @@ footer {
         margin-right: 3px;
         margin-left: 3px;
         margin: 2px;
-        border: 10px white;
-        border-width: 10px;
-        border-radius: 30% 20% 30% 20%;
-
+        padding: 9px 20px;
+        border-radius: 30px;
         -webkit-tap-highlight-color: transparent;
         background: var(--purple-dark);
 
     }
 
-    .nav_panel>a:active{
+    .nav_panel>a:active {
         background-color: var(--purple-footer);
-        border-radius: 20% 30% 20% 30%;
+        padding: 9px 20px;
+        border-radius: 30px;
         transform: translateY(2px);
     }
 
