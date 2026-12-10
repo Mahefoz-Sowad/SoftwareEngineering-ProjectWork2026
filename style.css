@@ -919,6 +919,10 @@ footer {
         -webkit-tap-highlight-color: transparent;
 
     }
+    .nav_panel>a:focus {
+        background-color: var(--purple-dark);
+        border-radius: 10%;   
+    }
     .nav_panel>a:active{
         background-color: var(--purple-dark);
         border-radius: 10%;
