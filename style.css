@@ -911,7 +911,7 @@ footer {
         z-index: 999;
         transform: translateY(-100%);
         transition: transform 0.5s ease-out;
-        background-color: var(--purple-primary);
+        background-color: rgba(140, 43, 238, 0.955);
     }
 
 
@@ -922,13 +922,14 @@ footer {
         margin: 2px;
         padding: 9px 20px;
         border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
         -webkit-tap-highlight-color: transparent;
-        background: var(--purple-dark);
+        background: rgba(99, 27, 175, 0.4);
 
     }
 
     .nav_panel>a:active {
-        background-color: var(--purple-footer);
+        background: rgb(98, 20, 181);
         padding: 9px 20px;
         border-radius: 30px;
         transform: translateY(2px);
