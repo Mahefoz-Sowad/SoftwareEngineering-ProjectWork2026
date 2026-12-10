@@ -937,7 +937,7 @@ footer {
         transform: translateY(2px);
     }
     */
-    
+
     .nav_panel>a {
         display: inline-block;
         margin: 2px;
@@ -948,7 +948,7 @@ footer {
         -webkit-tap-highlight-color: transparent;
         touch-action: manipulation;
         user-select: none;
-        transition: background-color 120ms ease-out, transform 120ms ease-out;
+        transition: background-color 200ms ease-out, transform 120ms ease-out;
     }
     .nav_panel>a:active {
         background: rgb(98, 20, 181);
